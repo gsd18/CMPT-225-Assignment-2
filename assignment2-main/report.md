@@ -67,4 +67,4 @@ For testing AVLTree.java, we inserted duplicate keys and checked that the existi
 
 ## 5. Outside help
 
-Say whether you used AI tools or any other outside help, and how.
+We used AI to proofread for mistakes or things like useless comments and ensuring that our code style was the same across the project despite us each writing separate files in the project.
